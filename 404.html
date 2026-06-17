@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Page Not Found - Social Welfare Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css?v=3" />
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding-top: 80px;
+    }
+    
+    .error-section {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 5%;
+      background: var(--ivory);
+      text-align: center;
+    }
+    
+    .error-card {
+      background: var(--white);
+      border: 1px solid rgba(74,21,37,0.1);
+      border-radius: 4px;
+      padding: 4rem 3rem;
+      width: 100%;
+      max-width: 550px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+      animation: slideUpFade 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    
+    @keyframes slideUpFade {
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    
+    .error-code {
+      font-family: var(--font-display);
+      font-size: 6rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+    
+    .error-title {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--soil);
+      margin-bottom: 1rem;
+    }
+    
+    .error-text {
+      color: var(--subtext);
+      font-size: 1.1rem;
+      margin-bottom: 2.5rem;
+      line-height: 1.6;
+    }
+    
+    .error-buttons {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    
+    .btn-primary {
+      background: var(--soil);
+      color: var(--white);
+      padding: 1rem 2rem;
+      border-radius: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: var(--leaf); transform: translateY(-2px); }
+    
+    .btn-secondary {
+      background: var(--mist);
+      color: var(--soil);
+      padding: 1rem 2rem;
+      border-radius: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-secondary:hover { background: #e8dede; transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo" style="display:flex; align-items:center;"><img src="stackly_all_green.webp" alt="Stackly Logo" class="nav-logo-img"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="farmer.html">Farmer</a></li>
+      <li><a href="volunteer.html">Volunteer</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex; align-items:center;">
+      <a href="login.html" style="color:var(--mist); text-decoration:none; font-size:0.78rem; font-weight:500; letter-spacing:0.04em; text-transform:uppercase; padding:0.5rem 0.95rem; transition:color 0.2s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--mist)'">Log In</a>
+      <a href="donate.html" class="nav-cta">Donate Now</a>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMobileMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-menu" id="mobileMenu">
+    <a href="index.html" style="font-weight:600;">🏠 Home</a>
+    <a href="about.html">About Us</a>
+    <a href="events.html">Events</a>
+    <a href="farmer.html">Farmer</a>
+    <a href="volunteer.html">Volunteer</a>
+    <a href="contact.html">Get in Touch</a>
+    <div style="margin-top:1.5rem; display:flex; flex-direction:column; gap:0.8rem; border-top:1px solid #2A1C12; padding-top:1rem;">
+      <a href="login.html" style="color:var(--mist); font-weight:600; border:none; padding:0;">Log In</a>
+      <a href="register.html" style="color:var(--mist); font-weight:600; border:none; padding:0;">Create Account</a>
+      <a href="donate.html" style="color:var(--gold);font-weight:600; border:none; padding:0;">Donate Now →</a>
+    </div>
+  </div>
+
+  <section class="error-section">
+    <div class="error-card">
+      <div class="error-code">404</div>
+      <h1 class="error-title">Page Not Found</h1>
+      <p class="error-text">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+      <div class="error-buttons">
+        <button onclick="window.history.back()" class="btn-secondary" style="border:none; cursor:pointer;">← Go Back</button>
+        <a href="index.html" class="btn-primary">Return Home 🏠</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
+
+
+
+
+
+
